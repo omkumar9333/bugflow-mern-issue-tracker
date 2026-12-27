@@ -228,11 +228,17 @@ npm run build:client
 
 ## AI Development Experience (Code0 VS Code Extension)
 
-> **Instructions before submitting:** Install the [Code0 VS Code Extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0), perform **3–5 real development activities** in VS Code with Code0, and replace the bracketed placeholders below with your actual experience, what you independently checked, and the exact outcome.
+I used Code0 during BugFlow development to assist with code exploration, debugging, validation, and testing.  
+It helped me understand existing frontend and backend logic and identify potential edge cases.  
+I used its suggestions to improve error handling, API behavior, and component interactions.  
+I independently reviewed every suggestion before applying any changes.  
+I manually tested the affected features and verified the API responses.  
+I also ran the automated test suite to confirm that the changes worked correctly.  
+The final implementation and verification remained my responsibility.
 
 ### Overview
 
-`[Summarize how you used Code0 during development—for example: exploring the codebase, reviewing validation logic, writing edge-case tests, debugging API responses, or refactoring React components.]`
+I used the Code0 VS Code Extension as a development assistant while building BugFlow. I used it to explore the MERN codebase, review backend validation and centralized error handling, inspect Kanban drag-and-drop and optimistic rollback logic, evaluate MongoDB search and filtering edge cases, and identify additional API integration tests. I independently verified its suggestions by reviewing the affected files, running the application, testing user workflows manually, and executing `npm run test:server`. I kept only the suggestions that matched BugFlow’s requirements and confirmed the final behavior through these checks.
 
 ### Specific Tasks Where Code0 Was Used
 
