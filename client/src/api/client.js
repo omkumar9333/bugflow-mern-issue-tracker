@@ -1,4 +1,5 @@
 const TOKEN_KEY = 'bugflow_token';
+const API_BASE = (import.meta.env.VITE_API_URL || '/api').replace(/\/+$/, '');
 
 export function getToken() {
   return localStorage.getItem(TOKEN_KEY);
@@ -28,7 +29,7 @@ export async function apiRequest(path, options = {}) {
 
   let res;
   try {
-    res = await fetch(`/api${path}`, {
+    res = await fetch(`${API_BASE}${path}`, {
       ...options,
       headers,
       body: options.body !== undefined ? JSON.stringify(options.body) : undefined,
