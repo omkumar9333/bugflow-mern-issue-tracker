@@ -227,7 +227,7 @@ npm run build:client
 > Replace these placeholders with real screenshots taken from your running app (save images under `docs/screenshots/` and link them below).
 
 - **Login & Demo Access:** `![Login Page](C:\Users\Yash\Pictures\Screenshots)`
-- **Dashboard Overview:** `![Dashboard](C:\Users\Yash\Pictures\Screenshots)`
+- **Dashboard Overview:** `Screenshot 2026-12-27 091234.png`
 - **Issues List & Filters:** `![Issues List](C:\Users\Yash\Pictures\Screenshots)`
 - **Kanban Board:** `![Kanban Board](C:\Users\Yash\Pictures\Screenshots)`
 - **Issue Detail & Comments:** `![Issue Detail](C:\Users\Yash\Pictures\Screenshots)`
