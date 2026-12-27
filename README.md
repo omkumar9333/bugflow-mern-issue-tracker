@@ -218,7 +218,7 @@ npm run build:client
 
 ## Screenshots & Demonstration
 
-- **Login & Demo Access:** [`(C:\Users\Yash\Pictures\Screenshots)`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20103541.png)
+- **Login & Demo Access:** [`(C:\Users\Yash\Pictures\Screenshots)`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20103541.png)](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20103541.png)
 - **Dashboard Overview:** [`Screenshot 2026-12-27 091234.png`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20091234.png)
 - **Issues List & Filters:** [`(C:\Users\Yash\Pictures\Screenshots)`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20091347.png)
 - **Kanban Board:** [`(C:\Users\Yash\Pictures\Screenshots)`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20091421.png)
