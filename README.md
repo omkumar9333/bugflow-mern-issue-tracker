@@ -71,38 +71,32 @@ Small teams often lose track of bug reports across messages, documents, and stic
 ## Application Architecture
 
 ```text
-bugflow/
-├── server/
-│   ├── src/
-│   │   ├── config/          # Environment loading & MongoDB connection helpers
-│   │   ├── models/          # User, Project, Issue, Comment, Counter schemas
-│   │   ├── middleware/      # JWT auth guard, Zod validator, asyncHandler, errorHandler
-│   │   ├── validators/      # Declarative Zod schemas for auth, projects, issues, comments
-│   │   ├── controllers/     # Route handlers and MongoDB aggregation pipelines
-│   │   ├── routes/          # Modular Express routers mounted under /api
-│   │   ├── utils/           # AppError, JWT helpers, regex/ObjectId helpers
-│   │   ├── seeds/           # Idempotent sample data seeder (seed.js)
-│   │   ├── app.js           # Express app factory (importable by tests)
-│   │   └── server.js        # Entrypoint with graceful shutdown
-│   ├── tests/
-│   │   └── api.test.js      # End-to-end REST API & MongoDB integration tests
-│   ├── .env.example
-│   └── package.json
-├── client/
-│   ├── index.html
-│   ├── vite.config.js       # Proxies /api requests to http://localhost:5000
-│   ├── package.json
-│   └── src/
-│       ├── api/             # Fetch wrapper with token injection & typed error handling
-│       ├── context/         # AuthContext & ToastContext providers
-│       ├── components/      # AppLayout, Badges, Avatar, Modals, EmptyState, Spinner
-│       ├── pages/           # Login, Register, Dashboard, Issues, Board, Detail, Projects, Team
-│       ├── styles/          # Clean slate/indigo design system & responsive layout CSS
-│       ├── utils/           # Constants & date/initials formatters
-│       ├── App.jsx
-│       └── main.jsx
-├── package.json             # Root convenience scripts
-└── README.md
+┌────────────────────────────────────────────────────────────────┐
+│                             Users                              │
+│             Admin (Team Lead)  ·  Member (Dev / QA)            │
+└───────────────────────────────▲────────────────────────────────┘
+                                │
+                                ▼
+┌────────────────────────────────────────────────────────────────┐
+│                 Presentation Layer (Frontend)                  │
+│                  React.js + Vite + Custom CSS                  │
+│    Login • Dashboard • Issues • Kanban Board • Projects • Team │
+└───────────────────────────────▲────────────────────────────────┘
+                                │  REST API / JSON (JWT)
+                                ▼
+┌────────────────────────────────────────────────────────────────┐
+│                 Business Logic Layer (Backend)                 │
+│                      Node.js + Express.js                      │
+│     [ Authentication & JWT ]     [ Issue & Comment CRUD ]      │
+│     [ Project Management   ]     [ Dashboard Analytics  ]      │
+└───────────────────────────────▲────────────────────────────────┘
+                                │  Mongoose ODM
+                                ▼
+┌────────────────────────────────────────────────────────────────┐
+│                     Data Layer (Database)                      │
+│                            MongoDB                             │
+│         users • projects • issues • comments • counters        │
+└────────────────────────────────────────────────────────────────┘
 ```
 
 ### Main REST API Endpoints
