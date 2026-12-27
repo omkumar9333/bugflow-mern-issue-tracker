@@ -162,8 +162,8 @@ Edit `server/.env` if needed (especially `MONGO_URI` and a strong `JWT_SECRET` f
 ```env
 PORT=5000
 NODE_ENV=development
-MONGO_URI=mongodb://127.0.0.1:27017/bugflow
-JWT_SECRET=replace-this-with-a-strong-random-secret-key-min-32-chars
+MONGO_URI=your_mongodb_connection_string 
+JWT_SECRET=replace-this-with-a-strong-random-secret-ke
 JWT_EXPIRES_IN=7d
 CLIENT_ORIGIN=http://localhost:5173
 ```
