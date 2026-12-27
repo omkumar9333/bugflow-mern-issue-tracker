@@ -230,7 +230,7 @@ npm run build:client
 - **Dashboard Overview:** [`Screenshot 2026-12-27 091234.png`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20091234.png)
 - **Issues List & Filters:** [`![Issues List](C:\Users\Yash\Pictures\Screenshots)`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20091347.png)
 - **Kanban Board:** [`![Kanban Board](C:\Users\Yash\Pictures\Screenshots)`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20091421.png)
-- **Issue Detail & Comments:** `![Issue Detail](C:\Users\Yash\Pictures\Screenshots)`
+- **Issue Detail & Comments:** [`![Issue Detail](C:\Users\Yash\Pictures\Screenshots)`](https://github.com/omkumar9333/bugflow-mern-issue-tracker/blob/main/Screenshot%202026-12-27%20091455.png)
 
 ---
 
